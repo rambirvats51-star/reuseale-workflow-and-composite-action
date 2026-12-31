@@ -17,4 +17,4 @@ jobs:
           node-version: 20
 
       - name: Call Custom Action
-        uses: ./.github/actions/build.action/build acton.yml
+        uses: ./.github/actions/build.action/build action.yml
