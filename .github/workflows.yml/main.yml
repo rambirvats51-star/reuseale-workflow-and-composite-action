@@ -1,4 +1,4 @@
-name: Main Workflow
+name: Main Pipeline
 
 on:
   workflow_dispatch:
@@ -6,4 +6,3 @@ on:
 jobs:
   call-reusable:
     uses: ./.github/workflows/reusable.yml
-    
