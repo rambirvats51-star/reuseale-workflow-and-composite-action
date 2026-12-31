@@ -5,4 +5,4 @@ on:
 
 jobs:
   call-reusable:
-    uses: ./.github/workflows/ram reusable.yml
+    uses: ./.github/workflows/reusable.yml
