@@ -8,8 +8,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Welcome
-        run: echo "Hello Rambir"
+      - name: Checkout Code
+        uses: actions/checkout@v4
 
-      - name: Build
-        run: echo "Application Build Successfully"
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Call Custom Action
+        uses: ./.github/actions/build-action
